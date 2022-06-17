@@ -4,7 +4,7 @@
 - ログをログをコンテナログから確認
 - session の時間変更変更
     
-```diff:
+```diff
 - APP_NAME=laravel 
 + APP_NAME=アプリケーション名
   
