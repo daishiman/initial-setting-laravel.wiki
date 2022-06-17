@@ -1,18 +1,17 @@
 ## A. Create Laravel Project
-Build a new Laravel project.
+Laravel プロジェクトを新規に構築のとき
 
 ```zsh:
 $ git clone git@github.com:ucan-lab/docker-laravel.git
 $ cd docker-laravel
 $ make create-project
-$ make install-recommend-packages
 ```
 
 [http://localhost/](http://localhost/)
 
 
 ## B. Clone and Install
-It is assumed that Laravel is already installed.
+Laravel がすでにインストールされているとき
 
 ```zsh:
 $ git clone git@github.com:ucan-lab/docker-laravel.git
