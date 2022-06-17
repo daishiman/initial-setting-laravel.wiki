@@ -108,5 +108,3 @@ curl --create-dirs -sSo lang/ja/validation.php https://raw.githubusercontent.com
 
 
 
-
-
