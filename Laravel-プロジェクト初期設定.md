@@ -62,3 +62,16 @@ return [
     ],
 ];
 ```
+
+## 日本語翻訳ファイルの取得
+
+```zsh
+# docker コンテナ内に入る
+make app
+
+curl --create-dirs -sSo lang/ja.json https://raw.githubusercontent.com/Laravel-Lang/lang/main/locales/ja/ja.json
+curl --create-dirs -sSo lang/ja/auth.php https://raw.githubusercontent.com/Laravel-Lang/lang/main/locales/ja/auth.php
+curl --create-dirs -sSo lang/ja/pagination.php https://raw.githubusercontent.com/Laravel-Lang/lang/main/locales/ja/pagination.php
+curl --create-dirs -sSo lang/ja/passwords.php https://raw.githubusercontent.com/Laravel-Lang/lang/main/locales/ja/passwords.php
+curl --create-dirs -sSo lang/ja/validation.php https://raw.githubusercontent.com/Laravel-Lang/lang/main/locales/ja/validation.php
+```
