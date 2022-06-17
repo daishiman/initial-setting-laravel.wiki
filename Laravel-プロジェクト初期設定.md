@@ -4,7 +4,7 @@
 - ログをログをコンテナログから確認
 - session の時間変更変更
     
-```diff:.env と .env.example 
+```diff:
 - APP_NAME=laravel 
 + APP_NAME=アプリケーション名
   
@@ -25,7 +25,7 @@
     
 ## config/app.php のタイムゾーン＆言語設定
    
-```diff:config/app.php
+```diff
 return [
     // アプリケーションデフォルトのタイムゾーンを設定できます。
     // PHPの日付および日時関数を使用する際にこの設定を参照します。
@@ -48,7 +48,7 @@ return [
     
 ## config/database.php のデータベースの文字コード、照合順序の設定
     
-```diff:config/database.php
+```diff
 return [
     'connections' => [
         'mysql' => [
