@@ -75,3 +75,38 @@ curl --create-dirs -sSo lang/ja/pagination.php https://raw.githubusercontent.com
 curl --create-dirs -sSo lang/ja/passwords.php https://raw.githubusercontent.com/Laravel-Lang/lang/main/locales/ja/passwords.php
 curl --create-dirs -sSo lang/ja/validation.php https://raw.githubusercontent.com/Laravel-Lang/lang/main/locales/ja/validation.php
 ```
+
+## composer.json 基本情報
+
+```zsh
+{
+    "name": "your-vendor-name/your-project-name",
+    "type": "project",
+    "description": "プロジェクトの説明",
+    "license": "proprietary",
+}
+```
+
+- name: プロジェクト名
+- description: プロジェクトの説明
+- license: 社内のプライベートな開発であれば `proprietary` と明示
+
+
+### composer.json のPHPのバージョン指定
+
+```zsh
+{
+    "require": {
+        "php": "^8.1",
+        ...
+    },
+    ...
+}
+```
+
+
+
+
+
+
+
