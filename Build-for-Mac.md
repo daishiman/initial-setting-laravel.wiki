@@ -4,7 +4,7 @@ Laravel プロジェクトを新規に構築のとき
 ### Laravel v9.11 がインストール済みのリポジトリをクローンする時
 
 ```zsh:
-$ git clone　-b git@github.com:daishiman/initial-setting-laravel.git
+$ git clone　git@github.com:daishiman/initial-setting-laravel.git
 $ cd docker-laravel
 $ make create-project
 ```
@@ -12,7 +12,7 @@ $ make create-project
 ### Laravel がインストールされていないリポジトリをクローンする時
 
 ```zsh:
-$ git clone git@github.com:daishiman/initial-setting-laravel.git feature/初期クローン用ブランチ
+$ git clone -b git@github.com:daishiman/initial-setting-laravel.git feature/初期クローン用ブランチ
 $ cd docker-laravel
 $ make create-project
 ```
