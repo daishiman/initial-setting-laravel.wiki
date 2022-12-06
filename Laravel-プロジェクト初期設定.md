@@ -1,6 +1,6 @@
 ## .env と .env.example の修正
 - アプリケーション名の変更
-- DB情報の追記
+- DB情報の追記（デフォルトを MySQL の設定としています）
 - ログをログをコンテナログから確認
 - session の時間変更変更
     
@@ -46,7 +46,7 @@ return [
 ],
 ```
     
-## config/database.php のデータベースの文字コード、照合順序の設定
+## config/database.php のデータベースの文字コード、照合順序の設定（デフォルトを MySQL の設定としています）
     
 ```diff
 return [
