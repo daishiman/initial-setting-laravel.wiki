@@ -27,5 +27,5 @@ cd docker-laravel
 # Git clone your Laravel project to the docker-laravel/backend directory
 git clone git@github.com:laravel/laravel.git docker-laravel/backend
 
-$ make init
+make init
 ```
