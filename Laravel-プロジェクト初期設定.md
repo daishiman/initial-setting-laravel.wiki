@@ -1,9 +1,13 @@
-## .env と .env.example の修正
+## .env の作成
 - アプリケーション名の変更
 - DB情報の追記（デフォルトを MySQL の設定としています）
 - ログをログをコンテナログから確認
 - session の時間変更変更
     
+.env.example をコピーして .env とファイル名をを変更する
+
+.env の内容を下記に変更する
+
 ```diff
 - APP_NAME=laravel 
 + APP_NAME=アプリケーション名
